@@ -1,0 +1,52 @@
+//* Conexiones *//
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+//* - *//
+
+//* PAGES: PROYECTOS (proyectos.html) *//
+
+.mis_proyectos {
+    margin-top: $espacio-xl;
+
+    .titulo_proyecto {
+        @extend %banner-seccion;
+        @include flex(row, flex-start, center);
+        background: linear-gradient(135deg, var(--fondo-1), var(--fondo-2));
+
+        & h2 {
+            margin: 0;
+            font-size: $font-xl;
+            font-weight: 700;
+            line-height: 1.15;
+            letter-spacing: -0.02rem;
+            color: #ffffff;
+        }
+    }
+
+    .proyectos_grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: $espacio-md;
+        margin-top: $espacio-md;
+    }
+
+    &:nth-of-type(2) .titulo_proyecto {
+       background: url("../assets/img/banner.webp") center / cover no-repeat;
+        --fondo-1: #ede7fb;
+        --fondo-2: #F7F4FE;
+    }
+
+    &:nth-of-type(3) .titulo_proyecto {
+        background: url("../assets/img/banner.webp") center / cover no-repeat;
+        --fondo-1: #E6EEFF;
+        --fondo-2: #F5F8FF;
+    }
+
+    &:nth-of-type(4) .titulo_proyecto {
+        background: url("../assets/img/banner.webp") center / cover no-repeat;
+        --fondo-1: #FDEBD3;
+        --fondo-2: #FEF6EA;
+    }
+}
