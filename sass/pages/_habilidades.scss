@@ -1,0 +1,187 @@
+//* Conexiones *//
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+//* - *//
+
+//* PAGES: HABILIDADES (habilidades.html) *//
+
+.banner_diseño_grafico,
+.banner_diseño_ux_ui,
+.banner_diseño_web {
+    margin-top: $espacio-xl;
+
+    .banner_titulo {
+        @extend %banner-seccion;
+        display: grid;
+        align-items: center;
+        margin: 0;
+        background: linear-gradient(135deg, var(--fondo-1), var(--fondo-2));
+        font-size: $font-xl;
+        font-weight: 700;
+        line-height: 1.15;
+        letter-spacing: -0.02rem;
+        color: #ffffff;
+    }
+
+    .habilidades_grid {
+        margin-top: $espacio-md;
+    }
+}
+
+.banner_diseño_grafico {   
+    --fondo-1: #EDE7FB;
+    --fondo-2: #F7F4FE;
+}
+
+.banner_diseño_ux_ui {
+    --fondo-1: #E6EEFF;
+    --fondo-2: #F5F8FF;
+}
+
+.banner_diseño_web {
+    --fondo-1: #FDEBD3;
+    --fondo-2: #FEF6EA;
+}
+
+.banner_diseño_grafico .banner_titulo,
+.banner_diseño_ux_ui .banner_titulo,
+.banner_diseño_web .banner_titulo {
+    background: url("../assets/img/banner.webp") center / cover no-repeat;
+}
+
+.habilidades_grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-md;
+
+    :is(.card_gr, .card_uxui, .card_web) {
+        @extend %card-base;
+        --color: #{$gradiente-principal};
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        border-color: #E3E7EE;
+        border-radius: 1rem;
+        box-shadow: 0 0.0625rem 0.125rem rgba(16, 24, 40, 0.06), 0 0.5rem 1.5rem rgba(16, 24, 40, 0.06);
+
+        .card_gr_imagen,
+        .card_uxui_imagen,
+        .card_web_imagen {
+            position: relative;
+            aspect-ratio: 16 / 10;
+            background: linear-gradient(135deg, var(--fondo-1), var(--fondo-2));
+
+            & img {
+                @include size(100%);
+                display: block;
+                object-fit: cover;
+            }
+        }
+
+        .card_gr_insignia,
+        .card_uxui_insignia,
+        .card_web_insignia {
+            position: absolute;
+            top: 0.75rem;
+            right: 0.75rem;
+            padding: 0.25rem $espacio-lg;
+            border-radius: 0.375rem;
+            background: var(--color);
+            color: #FFFFFF;
+            font-size: $font-xs;
+            font-weight: 700;
+            line-height: 1.5;
+        }
+
+        .card_gr_contenido,
+        .card_uxui_contenido,
+        .card_web_contenido {
+            display: grid;
+            align-content: start;
+            gap: 0.25rem;
+            padding: $espacio-sm;
+
+            .card_gr_area,
+            .card_uxui_area,
+            .card_web_area {
+                margin: 0;
+                font-size: $font-xs;
+                font-weight: 600;
+                line-height: 1.5;
+                color: var(--color);
+            }
+
+            .card_gr_titulo,
+            .card_uxui_titulo,
+            .card_web_titulo {
+                margin: 0 0 0.25rem;
+                font-size: $font-xl;
+                font-weight: 600;
+                line-height: 1.333;
+                color: #0F172A;
+            }
+
+            .card_gr_descripcion,
+            .card_uxui_descripcion,
+            .card_web_descripcion {
+                margin: 0;
+                font-size: $font-sm;
+                font-weight: 400;
+                line-height: 1.5;
+                color: #5B6472;
+            }
+        }
+
+        .card_gr_pie,
+        .card_uxui_pie,
+        .card_web_pie {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            align-items: center;
+            min-height: 3rem;
+            padding: 0 $espacio-sm;
+            border-top: 0.0625rem solid #E9EDF3;
+            font-size: $font-xs;
+            line-height: 1.5;
+            color: #5B6472;
+
+            .card_gr_enlace,
+            .card_uxui_enlace,
+            .card_web_enlace {
+                display: grid;
+                grid-auto-flow: column;
+                align-items: center;
+                gap: 0.375rem;
+                color: var(--color);
+                font-size: 1.15rem;
+                font-weight: 500;
+                line-height: 1.5;
+                text-decoration: none;
+
+                &::after {
+                    @include size(0.375rem);
+                    content: "";
+                    border-top: 0.125rem solid currentColor;
+                    border-right: 0.125rem solid currentColor;
+                    transform: rotate(45deg);
+                }
+            }
+        }
+    }
+
+    .card_gr {
+        --fondo-1: #EDE7FB;
+        --fondo-2: #ff46b2;
+    }
+
+    .card_uxui {
+        --fondo-1: #E6EEFF;
+        --fondo-2: #5487ff;
+    }
+
+    .card_web {
+        --fondo-1: #FDEBD3;
+        --fondo-2: #a18d6e;
+    }
+}
