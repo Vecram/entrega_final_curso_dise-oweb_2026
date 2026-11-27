@@ -1,0 +1,31 @@
+//* Conexiones *//
+
+//* Utilidades
+@use "./utilities/mixins";
+@use "./utilities/variables";
+
+//* Base
+@use "./base/base";
+@use "./base/tipografia";
+
+//* Componentes
+@use "./components/buttons";
+@use "./components/cards";
+
+//* Layout
+@use "./layout/header";
+@use "./layout/main";
+@use "./layout/footer";
+
+//* Pages
+@use "./pages/contacto";
+@use "./pages/habilidades";
+@use "./pages/proyectos";
+@use "./pages/sobre-mi-y-faq";
+
+//* Animaciones
+@use "./animations/transitions";
+
+//* Media Queries
+@use "./layout/mq-tablet";
+@use "./layout/mq-desktop";

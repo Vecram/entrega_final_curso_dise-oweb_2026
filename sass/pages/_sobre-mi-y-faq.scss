@@ -1,0 +1,125 @@
+//* Conexiones *//
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+//* - *//
+
+//* SOBRE MI Y FAQ *//
+
+.faq {
+    h2 {
+        font-size: $font-xxl;
+        font-weight: 700;
+        color: #000000;
+    }
+
+    .faq-container {
+        width: 100%;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .faq-accordion {
+        @extend %card-base;
+        margin-bottom: 0.7rem;
+        border-color: #dfe4ea;
+        border-radius: 0.8rem;
+        box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, .04);
+
+        .accordion-item {
+            border: none;
+            border-bottom: 0.6rem solid #e8ebef;
+
+            &:last-child {
+                border-bottom: none;
+            }
+        }
+
+        .accordion-button {
+            padding: 1.4rem $espacio-sm;
+            background: #fff;
+            color: #202630;
+            font-size: $font-sm;
+            font-weight: 600;
+            box-shadow: none;
+            gap: $espacio-sm;
+
+            &:not(.collapsed) {
+                background: #fff;
+                color: #202630;
+            }
+
+            &::after {
+                @include size($font-sm);
+                background-size: $font-sm;
+                opacity: .7;
+            }
+        }
+
+        .accordion-body {
+            padding: 0.1875rem $espacio-sm 0.9375rem;
+            padding-left: $espacio-sm;
+            margin: 0.2rem 0.4rem 0.5rem 0.4rem;
+            color: #78869a;
+            font-size: $font-sm;
+            line-height: 1.7rem;
+            font-weight: 400;
+        }
+    }
+
+    .faq-number {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 3rem;
+        height: 2rem;
+        padding: 0rem $espacio-lg;
+        border-radius: 0.6rem;
+        background: $gradiente-principal;
+        color: #ffffff;
+        font-size: $font-sm;
+        font-weight: 800;
+        flex-shrink: 0;
+    }
+
+    .faq-contact {
+        @include flex(row, space-between, center, wrap);
+        margin-top: $espacio-lg;
+        padding: $espacio-lg;
+        background: $gradiente-principal;
+        border-radius: 0.8rem;
+        gap: $espacio-md;
+
+        .faq-contact-info {
+            @include flex(row, flex-start, center);
+            flex-grow: 1;
+            flex-shrink: 1;
+            flex-basis: 100%;
+            gap: $espacio-sm;
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
+        .faq-contact-icon {
+            color: #0758c9;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        .faq-contact-title {
+            color: #ffffff;
+            font-size: 1.7rem;
+            font-weight: 800;
+            margin-top: 0;
+            margin-bottom: $espacio-sm;
+        }
+
+        .faq-contact-text {
+            color: #ffffff;
+            font-size: $font-md;
+            max-width: none;
+            margin: 0;
+        }
+    }
+}

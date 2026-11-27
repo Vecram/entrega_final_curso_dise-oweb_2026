@@ -1,0 +1,67 @@
+//* Conexiones *//
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+//* - *//
+
+//* HEADER *//
+.navbar.nav_header {
+    --bs-navbar-color: #{$color-rojo-principal};
+    --bs-navbar-hover-color: #{$color-rojo-hover};
+    --bs-navbar-active-color: #{$color-rojo-principal};
+    --bs-navbar-nav-link-padding-x: 0;
+
+    flex-direction: row;
+    justify-content: space-between;
+
+    .navbar-brand {
+        flex-shrink: 0;
+        margin: 0;
+        padding: 0;
+
+        img {
+            @include size(10rem, auto);
+        }
+    }
+
+    .navbar-nav {
+        gap: $espacio-sm;
+
+        .nav-link {
+            font-size: $font-lg;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+    }
+}
+
+.nav_header {
+    @include flex(column, flex-start, center);
+    gap: $espacio-md;
+
+    .logo_area {
+        flex-shrink: 0;
+    }
+
+    figure img {
+        @include size(8.5rem, auto);
+    }
+
+    .navbar ul {
+        @include flex(row, center, stretch, wrap);
+        gap: $espacio-sm 2rem;
+        list-style: none;
+        font-size: 1.3rem;
+
+        li {
+            white-space: nowrap;
+
+            a {
+                display: inline-block;
+                text-decoration: none;
+                color: $color-rojo-principal;
+            }
+        }
+    }
+}

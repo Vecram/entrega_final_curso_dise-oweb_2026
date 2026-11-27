@@ -1,0 +1,40 @@
+//* Conexiones *//
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+//* - *//
+
+//* FOOTER *//
+.footer_nav_principal,
+.footer_nav_redes {
+    .nav-link {
+        color: $color-rojo-principal;
+        padding: 0.25rem 0;
+        white-space: nowrap;
+        text-decoration: none;
+        font-size: $font-sm;
+    }
+
+    .nav-link:hover,
+    .nav-link:focus {
+        color: $color-rojo-principal;
+        text-decoration: none;
+    }
+}
+
+.footer_icon {
+    @include size($font-lg);
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.footer_logo {
+    @include size(10rem, auto);
+    display: block;
+}
+
+.footer_copyright {
+    font-size: $font-xs;
+    line-height: 1.6;
+}

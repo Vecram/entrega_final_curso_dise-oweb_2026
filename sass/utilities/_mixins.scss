@@ -1,0 +1,38 @@
+//* Mixin *//
+
+@use "../utilities/variables" as *;
+
+//* - *//
+
+//* Mixin 1: Flexbox
+@mixin flex($direction: row, $justify: flex-start, $align: stretch, $wrap: nowrap) {
+    display: flex;
+    flex-direction: $direction;
+    justify-content: $justify;
+    align-items: $align;
+    flex-wrap: $wrap;
+}
+
+//* Mixin 2: Dimensiones rápidas (ancho y alto)
+@mixin size($width, $height: $width) {
+    width: $width;
+    height: $height;
+}
+
+//* Extend 1: Base tarjetas/contenedores blancos
+%card-base {
+    background: #ffffff;
+    border: 0.0625rem solid #e5e8ed;
+    overflow: hidden;
+}
+
+//* Extend 2: Estilo compartido para los banners de sección
+%banner-seccion {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 7rem;
+    padding: $espacio-lg $espacio-lg;
+    border: 0.0625rem solid #E3E7EE;
+    border-radius: 1.2rem;
+    box-shadow: 0 0.0625rem 0.125rem rgba(16, 24, 40, 0.06), 0 0.5rem 1.5rem rgba(16, 24, 40, 0.06);
+}

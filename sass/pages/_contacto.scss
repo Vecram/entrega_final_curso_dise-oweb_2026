@@ -1,0 +1,151 @@
+//* Conexiones *//
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+//* - *//
+
+//* PAGES: CONTACTO (contacto.html) *//
+main.margenes_globales:has(.formulario_contacto) {
+    display: grid;
+    grid-template-columns: 1fr;
+    column-gap: $espacio-md;
+    row-gap: $espacio-md;
+    align-items: stretch;
+
+    & > .hero_container {
+        grid-column: 1 / -1;
+    }
+
+    & > .contacto_container {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    &::after {
+        @include flex(row, center, center);
+        content: "\A Espacio reservado para el mapa de Google";
+        white-space: pre-line;
+        grid-column: 1;
+        grid-row: auto;
+        text-align: center;
+        min-height: 20rem;
+        padding: 1.2rem;
+        box-sizing: border-box;
+        background: #eef3fb;
+        border: 0.6rem dashed #b9c8e0;
+        border-radius: 0.6rem;
+        color: #6b7d96;
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    &:has(.contacto_mapa)::after {
+        display: none;
+    }
+
+    & > .contacto_mapa {
+        @extend %card-base;
+        grid-column: 1;
+        grid-row: auto;
+        min-height: 20rem;
+        border-color: #e1e5eb;
+        border-radius: 8px;
+        background: #eef3fb;
+
+        & iframe {
+            @include size(100%);
+            display: block;
+            min-height: 20rem;
+            border: 0;
+        }
+    }
+}
+
+.contacto_container {
+    @extend %card-base;
+    border-color: #e1e5eb;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .03);
+
+    & h2 {
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: #17202d;
+        margin: 0 0 3px;
+    }
+
+    & > p {
+        font-size: $font-md;
+        color: #718096;
+        margin: 0 0 $espacio-sm;
+        padding-bottom: $espacio-sm;
+        border-bottom: 1px solid #e5e9ef;
+    }
+}
+
+.formulario_contacto {
+    margin-top: $espacio-sm;
+
+    & .formulario_contacto_campo {
+        width: 100%;
+        margin-bottom: $espacio-sm;
+
+        &:has(:user-invalid)::after {
+            content: "Revisá este campo, es obligatorio.";
+            display: block;
+            color: #dc3545;
+            font-size: $font-xs;
+            margin-top: 0.4rem;
+        }
+
+        &:has(input[type="email"]:user-invalid)::after {
+            content: "Ingresá un correo electrónico válido.";
+        }
+    }
+
+    & .formulario_contacto_label {
+        display: block;
+        font-size: $font-sm;
+        font-weight: 500;
+        color: #17202d;
+        margin-bottom: 0.6rem;
+    }
+
+    & .formulario_contacto_input,
+    & .formulario_contacto_textarea {
+        width: 100%;
+        min-height: 4rem;
+        border: 0.06rem solid #d8dee7;
+        border-radius: 0.3rem;
+        font-size: $font-lg;
+        color: #17202d;
+        padding: $espacio-sm 1.2rem;
+        background: #ffffff;
+        outline: none;
+        box-sizing: border-box;
+
+        &::placeholder {
+            color: #8b9ab0;
+        }
+
+        &:focus {
+            border-color: #ff57ff;
+            box-shadow: 0 0 0 0.125rem rgba(22, 119, 255, .10);
+        }
+
+        &:user-invalid {
+            border-color: #dc3545;
+
+            &:focus {
+                box-shadow: 0 0 0 125rem rgba(220, 53, 69, .12);
+            }
+        }
+    }
+
+    & .formulario_contacto_textarea {
+        height: 12rem;
+        resize: vertical;
+    }
+}

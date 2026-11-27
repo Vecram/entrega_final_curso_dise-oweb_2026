@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos y Casos de Estudio</title>
+    <meta name="description" content="Explora mi portfolio de diseño y descubre proyectos de branding, identidad visual, diseño UX/UI y desarrollo web creados para generar resultados.">
+    
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">    
+    <link rel="stylesheet" href="../style/main.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="margenes_globales">
+
+        <nav class="navbar navbar-expand-md nav_header">
+            <div class="container-fluid">
+
+                <!-- Logo (izquierda) -->
+                <a class="navbar-brand" href="../index.html">
+                    <img src="../assets/img/logo_personal.webp" alt="logo personal">
+                </a>
+
+                <!-- Botón hamburguesa (solo mobile) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#navbarTopDrawer" aria-controls="navbarTopDrawer" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menú: drawer en mobile, en línea en desktop -->
+                <div class="offcanvas offcanvas-top" tabindex="-1" id="navbarTopDrawer"
+                    aria-labelledby="navbarTopDrawerLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="navbarTopDrawerLabel">Menú</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                            aria-label="Cerrar"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-md-end flex-grow-1">
+                            <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                    href="../index.html">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/sobre-mi-y-faq.html">Sobre mi y
+                                    FAQ</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/proyectos.html">Proyectos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/habilidades.html">Habilidades</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/contacto.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+
+    </header>
+
+    <!-- Main -->
+    <main class="margenes_globales">
+
+        <!-- Contenedor Hero -->
+        <section class="hero_container">
+
+            <h1>
+                Hola! mi nombre es Matías Marcev
+            </h1>
+
+            <p>
+                Bienvenida/o a mi portfolio, aquí encontraras una muestra de mis trabajos
+            </p>
+
+            <button type="button" id="btn-contactarme" class="btn-contacto"
+                onclick="window.location.href='https://web.whatsapp.com/login/'">
+                CONTACTARME
+            </button>
+
+        </section>
+
+        <!-- Sección Proyectos -->
+        <!-- Sección Diseño de Branding -->
+        <section class="mis_proyectos">
+
+            <div class="titulo_proyecto animate__animated animate__fadeInLeftBig">
+
+                <h2>
+                    Diseño Gráfico
+                </h2>
+
+            </div>
+
+            <!-- Cards Proyectos -->
+            <div class="proyectos_grid">
+
+                <!-- Card 1 -->
+                <article class="card_proyecto animate__animated animate__fadeInUp animate__delay-1s">
+
+                    <!-- Card Imagen y Año -->
+                    <div class="card_media">
+                        <figure>
+                            <img src="../assets/img/diseño_de_marca_cromo.webp" alt="Branding Cromo herramientas para el hogar">
+                        </figure>
+
+                        <span class="card_año">2026</span>
+                    </div>
+
+                    <!-- Contenido -->
+                    <div class="card_contenido">
+                        <span class="card_categoria">Diseño de identidad</span>
+
+                        <h3 class="card_titulo">
+                            Cromo 
+                        </h3>
+
+                        <p class="card_descripcion">
+                            Diseño de identidad Cromo herramientas pesadas para el hogar.
+                        </p>
+
+                        <a class="card_enlace" href="https://www.behance.net/gallery/245083973/Identidad-visual-Cromo" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card_proyecto animate__animated animate__fadeInUp animate__delay-1s">
+
+                    <!-- Card Imagen y Año -->
+                    <div class="card_media">
+                        <figure>
+                            <img src="../assets/img/diseño_de_logo_centro_medico.webp" alt="Branding Centro Medico Integral Fitz Roy">
+                        </figure>
+
+                        <span class="card_año">2026</span>
+                    </div>
+
+                    <!-- Contenido -->
+                    <div class="card_contenido">
+                        <span class="card_categoria">Diseño de identidad</span>
+
+                        <h3 class="card_titulo">
+                            Centro Médico Integral Fitz Roy
+                        </h3>
+
+                        <p class="card_descripcion">
+                            Diseño de identidad para Centro Medico Integral Fitz Roy.
+                        </p>
+                        
+                        <a class="card_enlace" href="https://www.behance.net/gallery/245093645/Identidad-visual-Centro-Mdico-Integral-Fitz-Roy" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card_proyecto animate__animated animate__fadeInUp animate__delay-1s">
+
+                    <!-- Card Imagen y Año -->
+                    <div class="card_media">
+                        <figure>
+                            <img src="../assets/img/diseño_sistema_no_gender.webp" alt="Branding No Gender, visibilizar e incluir realmente a las personas LGBTQI+">
+                        </figure>
+
+                        <span class="card_año">2026</span>
+                    </div>
+
+                    <!-- Contenido -->
+                    <div class="card_contenido">
+                        <span class="card_categoria">Diseño de identidad</span>
+
+                        <h3 class="card_titulo">
+                            No Gender
+                        </h3>
+
+                        <p class="card_descripcion">
+                            Propuesta identidad No Gender concientización sobre el colectivo LGBTQI+.
+                        </p>
+
+                        <a class="card_enlace" href="https://www.behance.net/gallery/245103889/Identidad-visual-No-Gender" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+
+                </article>
+
+                <!-- Card 4 -->
+                <article class="card_proyecto animate__animated animate__fadeInUp animate__delay-1s">
+
+                    <!-- Card Imagen y Año -->
+                    <div class="card_media">
+                        <figure>
+                            <img src="../assets/img/diseño_red_link.webp" alt="Branding red de cajeros Link">
+                        </figure>
+
+                        <span class="card_año">2026</span>
+                    </div>
+
+                    <!-- Contenido -->
+                    <div class="card_contenido">
+                        <span class="card_categoria">Diseño de identidad</span>
+
+                        <h3 class="card_titulo">
+                            Red Link
+                        </h3>
+
+                        <p class="card_descripcion">
+                            Rebranding de red de ATM Link.
+                        </p>
+
+                        <a class="card_enlace" href="https://www.behance.net/gallery/245106929/Identidad-visual-Red-Link" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+
+                </article>
+
+                <!-- Card 5 -->
+                <article class="card_proyecto animate__animated animate__fadeInUp animate__delay-1s">
+
+                    <!-- Card Imagen y Año -->
+                    <div class="card_media">
+                        <figure>
+                            <img src="../assets/img/diseño_sistema_yazz.webp" alt="Branding optica Yazz">
+                        </figure>
+
+                        <span class="card_año">2026</span>
+                    </div>
+
+                    <!-- Contenido -->
+                    <div class="card_contenido">
+                        <span class="card_categoria">Diseño de identidad</span>
+
+                        <h3 class="card_titulo">
+                            Yazz
+                        </h3>
+
+                        <p class="card_descripcion">
+                            Sistema de identidad de centro óptico.
+                        </p>
+
+                        <a class="card_enlace" href="https://tu-link-externo.com" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+
+                </article>
+
+                <!-- Card 6 -->
+                <article class="card_proyecto animate__animated animate__fadeInUp animate__delay-1s">
+
+                    <!-- Card Imagen y Año -->
+                    <div class="card_media">
+                        <figure>
+                            <img src="../assets/img/diseño_sobre_el_cine_expandido.webp" alt="Propuesta diseño editorial, Sobre el cine expandido">
+                        </figure>
+
+                        <span class="card_año">2026</span>
+                    </div>
+
+                    <!-- Contenido -->
+                    <div class="card_contenido">
+                        <span class="card_categoria">Diseño editorial</span>
+
+                        <h3 class="card_titulo">
+                            Sobre el cine expandido
+                        </h3>
+
+                        <p class="card_descripcion">
+                            Esta propuesta de diseño editorial aborda un ensayo existente desde una perspectiva personal.
+                        </p>
+
+                        <a class="card_enlace" href="https://www.behance.net/gallery/245083653/Sobre-el-cine-expandido" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección Diseño UX/UI -->
+        <section class="mis_proyectos">
+
+            <div class="titulo_proyecto animate__animated animate__fadeInLeftBig">
+
+                <h2>
+                    Diseño UX/UI
+                </h2>
+
+            </div>
+
+            <!-- Cards Proyectos -->
+            <div class="proyectos_grid">
+
+                <!-- Card 1 -->
+                <article class="card_proyecto animate__animated animate__fadeInUp animate__delay-1s">
+
+                    <!-- Card Imagen y Año -->
+                    <div class="card_media">
+                        <figure>
+                            <img src="../assets/img/ux_ui_activávidas.webp" alt="Proyecto UX/UI Activávidas donación de sangre">
+                        </figure>
+
+                        <span class="card_año">2026</span>
+                    </div>
+
+                    <!-- Contenido -->
+                    <div class="card_contenido">
+                        <span class="card_categoria">Diseño UX/UI</span>
+
+                        <h3 class="card_titulo">
+                            Activávidas 
+                        </h3>
+
+                        <p class="card_descripcion">
+                            Un proyecto con el objetivo de incentivar la donación de sangre en la Ciudad de Buenos Aires.
+                        </p>
+                        
+                        <a class="card_enlace" href="https://www.behance.net/gallery/180007799/Diseno-UXUI-Activavidas" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card_proyecto animate__animated animate__fadeInUp animate__delay-1s">
+
+                    <!-- Card Imagen y Año -->
+                    <div class="card_media">
+                        <figure>
+                            <img src="../assets/img/ux_ui_banco_de_la_pampa.webp" alt="Proyecto UX/UI Rediseño Banco de La Pampa">
+                        </figure>
+
+                        <span class="card_año">2026</span>
+                    </div>
+
+                    <!-- Contenido -->
+                    <div class="card_contenido">
+                        <span class="card_categoria">Diseño UX/UI</span>
+
+                        <h3 class="card_titulo">
+                            Banco de La Pampa
+                        </h3>
+
+                        <p class="card_descripcion">
+                            Proyecto de optimización y actualización de la UX/UI del Homebanking del Banco de La Pampa.
+                        </p>
+
+                        <a class="card_enlace" href="https://www.behance.net/gallery/249609819/Banco-de-La-Pampa-Diseno-UXUI" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card_proyecto animate__animated animate__fadeInUp animate__delay-1s">
+
+                    <!-- Card Imagen y Año -->
+                    <div class="card_media">
+                        <figure>
+                            <img src="../assets/img/ux_ui_Sugarless.webp" alt="Diseño de app Sugarless, para personas diabeticasS">
+                        </figure>
+
+                        <span class="card_año">2026</span>
+                    </div>
+
+                    <!-- Contenido -->
+                    <div class="card_contenido">
+                        <span class="card_categoria">Diseño UX/UI</span>
+
+                        <h3 class="card_titulo">
+                            Sugarless
+                        </h3>
+
+                        <p class="card_descripcion">
+                            Una app pensada para personas con insulinoresistencia y diabetes de tipo dos.
+                        </p>
+
+                        <a class="card_enlace" href="https://www.behance.net/gallery/245223469/Sugarless-Diseno-UXUI" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección Diseño Web -->
+        <section class="mis_proyectos">
+
+            <div class="titulo_proyecto animate__animated animate__fadeInLeftBig">
+
+                <h2>
+                    Diseño Web
+                </h2>
+
+            </div>
+
+            <!-- Cards Proyectos -->
+            <div class="proyectos_grid">
+
+                <!-- Card 1 -->
+                <article class="card_proyecto animate__animated animate__fadeInUp animate__delay-1s">
+
+                    <!-- Card Imagen y Año -->
+                    <div class="card_media">
+                        <figure>
+                            <img src="../assets/img/proyecto_proximamente.webp" alt="Proyectos de diseño web proximamente">
+                        </figure>
+
+                        <span class="card_año">2026</span>
+                    </div>
+
+                    <!-- Contenido -->
+                    <div class="card_contenido">
+                        <span class="card_categoria">Diseño web</span>
+
+                        <h3 class="card_titulo">
+                            Diseño Web Proximamente
+                        </h3>
+
+                        <p class="card_descripcion">
+                            Geometría modular y estudio de iluminación para un espacio de contemplación.
+                        </p>
+
+                        <a class="card_enlace" href="../pages/proyectos.html" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer_container margenes_globales d-flex flex-column gap-4 gap-md-5">
+
+        <!-- Fila 1: logo (columna 2 de 12 en tablet y desktop; centrado en mobile) -->
+        <div class="footer_fila_logo row gx-0">
+            <div class="col-12 col-md-10 offset-md-1 d-flex justify-content-center justify-content-md-start">
+                <img src="../assets/img/logo_personal.webp" alt="logo personal" class="footer_logo">
+            </div>
+        </div>
+
+        <!-- Fila 2: navegación principal (columna 3) + redes (la columna bajo el logo queda vacía) -->
+        <div class="footer_fila_nav row gx-0 gy-4 gy-md-0">
+
+            <!-- Navegación principal -->
+            <nav class="footer_nav_principal col-12 col-md-1 offset-md-2 pe-md-4" aria-label="Navegación principal">
+                <ul class="nav flex-column align-items-center align-items-md-start">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./sobre-mi-y-faq.html">Sobre mi y FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./proyectos.html">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./habilidades.html">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Navegación redes -->
+            <nav class="footer_nav_redes col-12 col-md-2" aria-label="Navegación a redes sociales">
+                <ul class="nav flex-column align-items-center align-items-md-start">
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-2" href="https://www.instagram.com/
+                        ">
+                            <img src="../assets/img/instagramlogo.png" alt="logo instagram" class="footer_icon">
+                            <span>Instagram</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-2" href="https://www.behance.net/matiasmarcev">
+                            <img src="../assets/img/behancelogo.png" alt="logo behance" class="footer_icon">
+                            <span>Behance</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-2" href="https://accounts.google.com/v3/signin/identifier?continue=https://mail.google.com/mail/?service%3Dmail%26flowName%3DGlifWebSignIn%26flowEntry%3DAccountChooser%26ec%3Dasw-gmail-globalnav-signin&uj=gafb-gmail_asw-def-globalnav-419&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-2061152893:1795592286761982">
+                            <img src="../assets/img/gmaillogo.png" alt="gmail logo" class="footer_icon">
+                            <span>Email</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <p class="footer_copyright text-body-secondary text-center">
+            Copyright © 2026 Matías Marcev. Todos los derechos reservados. Todo el material visual y creativo
+            presentado en este portfolio es propiedad intelectual de Matías Marcev y queda prohibido su uso,
+            reproducción, modificación o distribución, total o parcial, sin autorización expresa de su titular.
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+
+</body>
+
+</html>

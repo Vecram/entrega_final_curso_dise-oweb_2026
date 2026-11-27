@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Presupuestos</title>
+    <meta name="description" content="¿Tenes un proyecto en mente? Ponete en contacto conmigo para cotizar el diseño de tu marca, desarrollo web o interfaz UX/UI. ¡Hablemos hoy!">
+    
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">   
+    <link rel="stylesheet" href="../style/main.css">    
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="margenes_globales">
+
+        <nav class="navbar navbar-expand-md nav_header">
+            <div class="container-fluid">
+
+                <!-- Logo (izquierda) -->
+                <a class="navbar-brand" href="../index.html">
+                    <img src="../assets/img/logo_personal.webp" alt="logo personal">
+                </a>
+
+                <!-- Botón hamburguesa (solo mobile) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#navbarTopDrawer" aria-controls="navbarTopDrawer" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menú: drawer en mobile, en línea en desktop -->
+                <div class="offcanvas offcanvas-top" tabindex="-1" id="navbarTopDrawer"
+                    aria-labelledby="navbarTopDrawerLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="navbarTopDrawerLabel">Menú</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                            aria-label="Cerrar"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-md-end flex-grow-1">
+                            <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                    href="../index.html">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/sobre-mi-y-faq.html">Sobre mi y
+                                    FAQ</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/proyectos.html">Proyectos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/habilidades.html">Habilidades</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/contacto.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+
+    </header>
+
+    <!-- Main -->
+    <main class="margenes_globales">
+
+        <!-- Contenedor Hero -->
+        <section class="hero_container">
+
+            <h1>
+                ¿Tenés una idea? Construyamosla juntos.
+            </h1>
+
+            <p>
+                Estoy abierto a nuevos proyectos, desafíos y oportunidades de colaboración.
+                Si tenés una idea en mente o buscás darle vida a un proyecto, contame tu
+                propuesta y encontremos juntos la mejor manera de hacerla realidad.
+            </p>
+
+            <button type="button" id="btn-contactarme" class="btn-contacto" onclick="window.location.href='https://web.whatsapp.com/login/'">
+                CONTACTARME
+            </button>
+
+        </section>      
+
+        <!-- Sección Formulario -->
+        <section class="contacto_container">
+
+            <h2>Contame sobre tu proyecto</h2>
+
+            <p>
+                Completá el formulario y contame qué tenés en mente.
+                Me pondré en contacto con vos a la brevedad.
+            </p>
+
+            <form class="formulario_contacto" action="#" method="post">
+
+                <!-- Campo Nombre -->
+                <div class="formulario_contacto_campo">
+                    <label class="formulario_contacto_label" for="nombre">
+                        Nombre y apellido
+                    </label>
+
+                    <input class="formulario_contacto_input" type="text" id="nombre" name="nombre"
+                        placeholder="Ej. Martin Gonzales" autocomplete="name" required>
+                </div>
+
+                <!-- Campo Email -->
+                <div class="formulario_contacto_campo">
+                    <label class="formulario_contacto_label" for="email">
+                        Correo electrónico
+                    </label>
+
+                    <input class="formulario_contacto_input" type="email" id="email" name="email"
+                        placeholder="Ej. nombre@correo.com" autocomplete="email" required>
+                </div>
+
+                <!-- Campo Mensaje -->
+                <div class="formulario_contacto_campo">
+                    <label class="formulario_contacto_label" for="mensaje">
+                        Contame sobre tu proyecto
+                    </label>
+
+                    <textarea class="formulario_contacto_textarea" id="mensaje" name="mensaje" rows="5"
+                        placeholder="¿Qué tenés en mente? Contame un poco sobre tu idea o propuesta..."
+                        required></textarea>
+                </div>
+
+                <!-- Botón de envío -->
+                <button class="formulario_contacto_boton" type="submit">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="contacto_mapa">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d10733.487259030415!2d-58.417741040414434!3d-34.589220338899416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sar!4v1795381227324!5m2!1ses-419!2sar"
+                title="Ubicación en Google Maps" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer_container margenes_globales d-flex flex-column gap-4 gap-md-5">
+
+        <!-- Fila 1: logo (columna 2 de 12 en tablet y desktop; centrado en mobile) -->
+        <div class="footer_fila_logo row gx-0">
+            <div class="col-12 col-md-10 offset-md-1 d-flex justify-content-center justify-content-md-start">
+                <img src="../assets/img/logo_personal.webp" alt="logo personal" class="footer_logo">
+            </div>
+        </div>
+
+        <!-- Fila 2: navegación principal (columna 3) + redes (la columna bajo el logo queda vacía) -->
+        <div class="footer_fila_nav row gx-0 gy-4 gy-md-0">
+
+            <!-- Navegación principal -->
+            <nav class="footer_nav_principal col-12 col-md-1 offset-md-2 pe-md-4" aria-label="Navegación principal">
+                <ul class="nav flex-column align-items-center align-items-md-start">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./sobre-mi-y-faq.html">Sobre mi y FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./proyectos.html">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./habilidades.html">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Navegación redes -->
+            <nav class="footer_nav_redes col-12 col-md-2" aria-label="Navegación a redes sociales">
+                <ul class="nav flex-column align-items-center align-items-md-start">
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-2" href="https://www.instagram.com/
+                        ">
+                            <img src="../assets/img/instagramlogo.png" alt="logo instagram" class="footer_icon">
+                            <span>Instagram</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-2" href="https://www.behance.net/matiasmarcev">
+                            <img src="../assets/img/behancelogo.png" alt="logo behance" class="footer_icon">
+                            <span>Behance</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-2" href="https://accounts.google.com/v3/signin/identifier?continue=https://mail.google.com/mail/?service%3Dmail%26flowName%3DGlifWebSignIn%26flowEntry%3DAccountChooser%26ec%3Dasw-gmail-globalnav-signin&uj=gafb-gmail_asw-def-globalnav-419&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-2061152893:1795592286761982">
+                            <img src="../assets/img/gmaillogo.png" alt="gmail logo" class="footer_icon">
+                            <span>Email</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <p class="footer_copyright text-body-secondary text-center">
+            Copyright © 2026 Matías Marcev. Todos los derechos reservados. Todo el material visual y creativo
+            presentado en este portfolio es propiedad intelectual de Matías Marcev y queda prohibido su uso,
+            reproducción, modificación o distribución, total o parcial, sin autorización expresa de su titular.
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+
+</body>
+
+</html>

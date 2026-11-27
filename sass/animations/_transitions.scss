@@ -1,0 +1,46 @@
+//* Conexiones *//
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+//* - *//
+
+//* Transiciones y Hover de Navbar *//
+@use "../utilities/variables" as *;
+
+.navbar.nav_header .navbar-nav .nav-link {
+    transition: transform 0.2s ease, color 0.2s ease;
+
+    &:hover {
+        transform: translateY(-2px) scale(0.97);
+    }
+}
+
+.nav_header .navbar ul li a {
+    transition: transform 0.2s ease;
+
+    &:hover {
+        transform: translateY(-2px) scale(0.97);
+    }
+}
+
+.card_proyecto {
+    transition: box-shadow 0.25s ease;
+
+    &:hover {
+        box-shadow: 0 0.3125rem 1.125rem rgba(0, 0, 0, 0.10);
+    }
+
+    .card_contenido .card_enlace {
+        transition: color 0.2s ease;
+
+        &:hover {
+            color: $color-azul-hover;
+        }
+    }
+}
+
+.formulario_contacto .formulario_contacto_input,
+.formulario_contacto .formulario_contacto_textarea {
+    transition: border-color 0.2s, box-shadow 0.2s;
+}

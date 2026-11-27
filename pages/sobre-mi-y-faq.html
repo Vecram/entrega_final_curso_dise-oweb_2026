@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mí y Preguntas Frecuentes</title>
+    <meta name="description" content="Conoce mi trayectoria como diseñador, mi metodología de trabajo en branding y UX/UI, y resuelve tus dudas sobre los procesos y servicios de diseño.">
+    
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">   
+    <link rel="stylesheet" href="../style/main.css">
+   
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="margenes_globales">
+
+        <nav class="navbar navbar-expand-md nav_header">
+            <div class="container-fluid">
+
+                <!-- Logo (izquierda) -->
+                <a class="navbar-brand" href="../index.html">
+                    <img src="../assets/img/logo_personal.webp" alt="logo personal">
+                </a>
+
+                <!-- Botón hamburguesa (solo mobile) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#navbarTopDrawer" aria-controls="navbarTopDrawer" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menú: drawer en mobile, en línea en desktop -->
+                <div class="offcanvas offcanvas-top" tabindex="-1" id="navbarTopDrawer"
+                    aria-labelledby="navbarTopDrawerLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="navbarTopDrawerLabel">Menú</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                            aria-label="Cerrar"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-md-end flex-grow-1">
+                            <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                    href="../index.html">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/sobre-mi-y-faq.html">Sobre mi y
+                                    FAQ</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/proyectos.html">Proyectos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/habilidades.html">Habilidades</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="../pages/contacto.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+
+    </header>
+
+    <!-- Main -->
+    <main class="margenes_globales">
+
+        <!-- Contenedor Hero -->
+        <section class="hero_container">
+
+            <h1>
+                Conociendome un poco más
+            </h1>
+
+            <div class="parrafos">
+                <p>
+                    Soy Diseñador Gráfico graduado en la <strong>Facultad de Arquitectura, Diseño y Urbanismo
+                        (UBA)</strong>, con
+                    especialización en
+                    UX/UI. Con el tiempo me fui acercando cada vez más a ese mundo. Hoy las dos áreas que más me
+                    interesan y en las
+                    que
+                    busco desarrollarme son el UX Research y el Branding. Me interesa entender cómo las personas
+                    interactúan con
+                    productos y marcas; cómo los perciben; cómo conectan con ellos.
+                </p>
+
+                <p>
+                    El deseo de seguir aprendiendo me llevó a explorar nuevos horizontes, ampliar mis conocimientos en
+                    Diseño de
+                    Experiencias de Usuario e iniciar una capacitación en Diseño Web.
+                    Actualmente busco seguir creciendo, formar parte de un equipo donde pueda aportar desde el diseño,
+                    la
+                    investigación
+                    y la construcción de identidad.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sección FAQ -->
+        <section class="faq">
+
+            <div titulo>
+                <h2>FAQ</h2>
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInLeftBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq1">
+
+                            <span class="faq-number">01</span>
+                            ¿Qué tipo de proyectos realizó?
+                        </button>
+                    </h2>
+
+                    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Me interesan especialmente los proyectos vinculados a UX Research, Branding y Diseño de
+                            Experiencias.
+                            Disfruto trabajar en proyectos donde pueda investigar, comprender a las personas y
+                            transformar esos hallazgos en
+                            decisiones de diseño que aporten valor a productos y marcas.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInRightBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq2">
+
+                            <span class="faq-number">02</span>
+                            ¿Qué podés aportar a un equipo de trabajo?
+                        </button>
+                    </h2>
+
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Puedo aportar una mirada integral que combina diseño, investigación y construcción de
+                            identidad. Mi formación en
+                            Diseño Gráfico me permite trabajar desde lo visual y conceptual, mientras que mi
+                            especialización en UX/UI y mi
+                            interés por UX Research me permiten abordar los proyectos desde la perspectiva de las
+                            personas y sus
+                            necesidades.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInLeftBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq3">
+
+                            <span class="faq-number">03</span>
+                            ¿Te interesa más el UX Research o el Branding?
+                        </button>
+                    </h2>
+
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Son dos áreas que actualmente me interesan mucho y que, aunque tienen enfoques diferentes,
+                            encuentro muy
+                            relacionadas. En ambas me interesa entender a las personas, detectar oportunidades y
+                            construir soluciones
+                            que generen una conexión significativa. Por eso, estoy abierto a proyectos que profundicen
+                            en cualquiera de
+                            las dos disciplinas.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInRightBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq4">
+
+                            <span class="faq-number">04</span>
+                            ¿Qué tipo de investigación de usuarios podés realizar?
+                        </button>
+                    </h2>
+
+                    <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Me interesa participar en distintas etapas del proceso de investigación: desde la definición
+                            de objetivos y
+                            preguntas de investigación hasta el relevamiento, análisis y síntesis de información.
+                            También me interesa transformar
+                            los hallazgos en insights accionables que puedan orientar decisiones de producto,
+                            experiencia o comunicación.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInLeftBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq5">
+
+                            <span class="faq-number">05</span>
+                            ¿Trabajás solamente en proyectos digitales?
+                        </button>
+                    </h2>
+
+                    <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            No. Si bien mi recorrido me acercó especialmente al mundo digital y al diseño de
+                            experiencias, mi formación
+                            en Diseño Gráfico me permite abordar proyectos desde una perspectiva más amplia. Me interesa
+                            trabajar tanto en
+                            productos y experiencias digitales como en proyectos de identidad y comunicación.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInRightBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq6">
+
+                            <span class="faq-number">06</span>
+                            ¿Podés trabajar en equipo?
+                        </button>
+                    </h2>
+
+                    <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Sí. Me interesa especialmente formar parte de equipos multidisciplinarios, donde pueda
+                            intercambiar
+                            conocimientos con personas de distintas áreas. Creo que el diseño se enriquece cuando se
+                            trabaja de manera colaborativa
+                            y se incorporan diferentes perspectivas al proceso.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInLeftBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq7">
+
+                            <span class="faq-number">07</span>
+                            ¿También trabajás de manera independiente?
+                        </button>
+                    </h2>
+
+                    <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Sí. Estoy abierto tanto a incorporarme a equipos de trabajo como a participar de proyectos
+                            de manera
+                            independiente, adaptándome a las necesidades y dinámicas de cada proyecto.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInRightBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq8">
+
+                            <span class="faq-number">08</span>
+                            ¿En qué etapa de un proyecto te interesa involucrarte?
+                        </button>
+                    </h2>
+
+                    <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Puedo involucrarme desde etapas tempranas, especialmente cuando es necesario entender un
+                            problema,
+                            investigar, definir oportunidades y establecer una dirección, pero también me interesa
+                            participar en las etapas de
+                            diseño y desarrollo de las soluciones.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInLeftBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq9">
+
+                            <span class="faq-number">09</span>
+                            ¿Qué te diferencia como diseñador?
+                        </button>
+                    </h2>
+
+                    <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Mi recorrido combina una formación sólida en Diseño Gráfico con una especialización en UX/UI
+                            y un interés
+                            creciente por la investigación y las experiencias de usuario. Busco no quedarme solamente
+                            con la solución visual, sino
+                            entender qué problema estamos resolviendo, para quién y por qué.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInRightBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq10">
+
+                            <span class="faq-number">10</span>
+                            ¿Estás abierto a seguir aprendiendo?
+                        </button>
+                    </h2>
+
+                    <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Constantemente. Una de las cosas que más valoro del diseño es que es un campo que está en
+                            permanente
+                            evolución. Actualmente continúo ampliando mis conocimientos en Diseño de Experiencias de
+                            Usuario y me encuentro
+                            capacitándome también en Diseño Web.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInLeftBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq11">
+
+                            <span class="faq-number">11</span>
+                            ¿Qué buscás en un próximo equipo o proyecto?
+                        </button>
+                    </h2>
+
+                    <div id="faq11" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Busco un espacio donde pueda seguir creciendo profesionalmente, aprender de otras personas y
+                            aportar desde
+                            mis conocimientos en diseño, investigación e identidad. Me interesan especialmente los
+                            equipos que valoran la
+                            colaboración, la curiosidad y el diseño como una herramienta para resolver problemas.
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion faq-accordion animate__animated animate__fadeInRightBig" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq12">
+
+                            <span class="faq-number">12</span>
+                            ¿Cómo podemos trabajar juntos?
+                        </button>
+                    </h2>
+
+                    <div id="faq12" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Si tenés un proyecto o simplemente querés conversar sobre una posible colaboración, podés
+                            contactarme.
+                            Estoy abierto a conocer nuevas propuestas, entender tu negocio y cómo poder resolver los
+                            problemas que actualmente podes estar teniendo.
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- CAJA DE CONTACTO -->
+            <div class="faq-contact">
+
+                <div class="faq-contact-info">
+
+                    <i class="bi bi-info-circle faq-contact-icon"></i>
+
+                    <div>
+                        <h6 class="faq-contact-title">
+                            ¿Cómo podemos trabajar juntos?
+                        </h6>
+
+                        <p class="faq-contact-text">
+                            Si tenés un proyecto o simplemente querés conversar sobre una posible colaboración, podés
+                            contactarme.
+                            Estoy abierto a conocer nuevas propuestas, entender tu negocio y cómo poder resolver los
+                            problemas que
+                            actualmente podés estar teniendo.
+                        </p>
+                    </div>
+
+                </div>
+
+                <a href="./contacto.html" class="faq-contact-btn">
+                    CONTACTARME
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer_container margenes_globales d-flex flex-column gap-4 gap-md-5">
+
+        <!-- Fila 1: logo (columna 2 de 12 en tablet y desktop; centrado en mobile) -->
+        <div class="footer_fila_logo row gx-0">
+            <div class="col-12 col-md-10 offset-md-1 d-flex justify-content-center justify-content-md-start">
+                <img src="../assets/img/logo_personal.webp" alt="logo personal" class="footer_logo">
+            </div>
+        </div>
+
+        <!-- Fila 2: navegación principal (columna 3) + redes (la columna bajo el logo queda vacía) -->
+        <div class="footer_fila_nav row gx-0 gy-4 gy-md-0">
+
+            <!-- Navegación principal -->
+            <nav class="footer_nav_principal col-12 col-md-1 offset-md-2 pe-md-4" aria-label="Navegación principal">
+                <ul class="nav flex-column align-items-center align-items-md-start">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./sobre-mi-y-faq.html">Sobre mi y FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./proyectos.html">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./habilidades.html">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Navegación redes -->
+            <nav class="footer_nav_redes col-12 col-md-2" aria-label="Navegación a redes sociales">
+                <ul class="nav flex-column align-items-center align-items-md-start">
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-2" href="https://www.instagram.com/
+                        ">
+                            <img src="../assets/img/instagramlogo.png" alt="logo instagram" class="footer_icon">
+                            <span>Instagram</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-2" href="https://www.behance.net/matiasmarcev">
+                            <img src="../assets/img/behancelogo.png" alt="logo behance" class="footer_icon">
+                            <span>Behance</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-2" href="https://accounts.google.com/v3/signin/identifier?continue=https://mail.google.com/mail/?service%3Dmail%26flowName%3DGlifWebSignIn%26flowEntry%3DAccountChooser%26ec%3Dasw-gmail-globalnav-signin&uj=gafb-gmail_asw-def-globalnav-419&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-2061152893:1795592286761982">
+                            <img src="../assets/img/gmaillogo.png" alt="gmail logo" class="footer_icon">
+                            <span>Email</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <p class="footer_copyright text-body-secondary text-center">
+            Copyright © 2026 Matías Marcev. Todos los derechos reservados. Todo el material visual y creativo
+            presentado en este portfolio es propiedad intelectual de Matías Marcev y queda prohibido su uso,
+            reproducción, modificación o distribución, total o parcial, sin autorización expresa de su titular.
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+
+</body>
+
+</html>

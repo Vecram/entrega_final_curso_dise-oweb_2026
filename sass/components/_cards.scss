@@ -1,0 +1,84 @@
+//* Conexiones *//
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+//* - *//
+
+//* COMPONENTES: CARDS (Inicio, Proyectos, Habilidades) *//
+
+.card_proyecto {
+    @extend %card-base;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    border-radius: 0.5rem;
+    font-family: Arial, sans-serif;
+
+    .card_media {
+        position: relative;
+
+        & figure {
+            margin: 0;
+        }
+
+        & img {
+            @include size(100%, 9.6875rem);
+            display: block;
+            object-fit: cover;
+        }
+
+        .card_año {
+            position: absolute;
+            top: 0.75rem;
+            right: 0.75rem;
+            padding: 0.25rem $espacio-lg;
+            border-radius: 0.375rem;
+            background: $gradiente-principal;
+            color: #ffffff;
+            font-size: $font-xs;
+            font-weight: 700;
+            line-height: 1.5;
+        }
+    }
+
+    .card_contenido {
+        display: grid;
+        grid-template-rows: auto auto 1fr auto;
+        padding: $espacio-sm;
+
+        .card_categoria {
+            display: block;
+            margin-bottom: 0.25rem;
+            font-size: $font-xs;
+            font-weight: 600;
+            line-height: 1.5;
+            color: $color-azul;
+        }
+
+        .card_titulo {
+            margin: 0 0 0.5rem;
+            font-size: $font-xl;
+            font-weight: 600;
+            line-height: 1.333;
+            color: #252b36;
+        }
+
+        .card_descripcion {
+            margin: 0;
+            font-size: $font-sm;
+            font-weight: 400;
+            line-height: 1.5;
+            color: #8490a0;
+        }
+
+        .card_enlace {
+            justify-self: end;
+            padding-top: $espacio-sm;
+            font-size: 1.15rem;
+            font-weight: 500;
+            line-height: 1.5;
+            color: $color-azul;
+            text-decoration: none;
+        }
+    }
+}
